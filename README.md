@@ -7,7 +7,7 @@ duty 0–100%. Cocok buat mengecek sinyal servo, dimmer LED, keluaran
 NE555, atau PWM dari mikrokontroler lain — tanpa osiloskop.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/MGqiAgXwh6o
 
 ## Komponen
 
