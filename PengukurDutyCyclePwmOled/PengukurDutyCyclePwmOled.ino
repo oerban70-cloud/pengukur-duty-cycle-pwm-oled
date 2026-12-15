@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/MGqiAgXwh6o
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Pengukur Duty Cycle PWM — ESP32 + OLED SSD1306 128x64
 //
 // Mengukur duty cycle sinyal PWM gelombang kotak (0-3,3 V) yang masuk
